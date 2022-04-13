@@ -21,6 +21,8 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 | Issue #                                         | Owner           | PR      | Summary                                                      |
 |-------------------------------------------------|-----------------|---------|--------------------------------------------------------------|
 | [#107911](/kubernetes/kubernetes/issues/107911) | @ruiwen-zhao    | [#6517](containerd/containerd/pull/6517) | Draft PR ready. Awaiting PR 102884 to merge into k/k |
+| [#109469](/kubernetes/kubernetes/issues/109469) | TBD             | TBD     | No owner, not started |
+
 
 ## GA Blocker Issues
 
