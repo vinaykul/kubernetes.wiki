@@ -1,12 +1,30 @@
 # Outstanding Issues and Status for [In-Place Pod Vertical Scaling](https://github.com/kubernetes/kubernetes/pull/102884/)
 
-## Release targets:
-| Stage | Target |
-|-------|--------|
-| Alpha | v1.25  |
-| Beta  | v1.26  |
-| GA    | v1.28  |
+## Release Milestone Targets
 
-| Issue # | Owner           | PR      | Summary                                         |
-|---------|-----------------|---------|-------------------------------------------------|
-|  #9043  |  @vinaykul      | 102884  | In node review (Derek)                          |
+| Stage | Milestone |
+|-------|-----------|
+| Alpha | v1.25     |
+| Beta  | v1.26     |
+| GA    | v1.28     |
+---------------------
+
+## Alpha Blocker Issues
+
+| Issue #                                         | Owner           | PR      | Summary                                                      |
+|-------------------------------------------------|-----------------|---------|--------------------------------------------------------------|
+| [#9043](/kubernetes/kubernetes/issues/9043)     | @vinaykul       | [#102884](kubernetes/kubernetes/pull/102884) | PR approved by SIG-API (Tim Hockin). Awaiting SIG-sched (@Huang-Wei) & SIG-node (Derek) review and approvals |
+
+## Beta Blocker Issues
+| Issue #                                         | Owner           | PR      | Summary                                                      |
+|-------------------------------------------------|-----------------|---------|--------------------------------------------------------------|
+| [#107911](/kubernetes/kubernetes/issues/107911) | @ruiwen-zhao    | [#6517](containerd/containerd/pull/6517) | Draft PR ready. Awaiting PR 102884 to merge into k/k |
+
+## GA Blocker Issues
+
+| Issue #                                         | Owner           | PR      | Summary                                                      |
+|-------------------------------------------------|-----------------|---------|--------------------------------------------------------------|
+| [#107911](/kubernetes/kubernetes/issues/107911) | @ruiwen-zhao    | [#6517](containerd/containerd/pull/6517) | Draft PR ready. Awaiting PR 102884 to merge into k/k |
+
+## Other Action Items
+
