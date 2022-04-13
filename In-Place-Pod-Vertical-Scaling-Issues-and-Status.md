@@ -1,4 +1,6 @@
-# Outstanding Issues and Status for [In-Place Pod Vertical Scaling](https://github.com/kubernetes/kubernetes/pull/102884/)
+# Objective
+
+Track the latest state and action items for [In-Place Pod Vertical Scaling](https://github.com/kubernetes/kubernetes/pull/102884/) feature
 
 ## Release Milestone Targets
 
