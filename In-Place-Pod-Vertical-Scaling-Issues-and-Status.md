@@ -29,7 +29,6 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 
 | Issue #                                         | Description                    | Owner           | PR      | Status                      |
 |-------------------------------------------------|--------------------------------|-----------------|---------|-----------------------------|
-| [#109469](/kubernetes/kubernetes/issues/109469) | Add cgroup v2 support          | TBD             | TBD     | No owner, not started       |
 | [#109547](/kubernetes/kubernetes/issues/109547) | TODO items to address in code  | TBD             | TBD     | No owner, not started       |
 
 ## GA+1 Issues
