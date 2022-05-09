@@ -20,11 +20,11 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 ## Beta Blocker Issues
 | Issue #                                         | Description                    | Owner           | PR      | Status                      |
 |-------------------------------------------------|--------------------------------|-----------------|---------|-----------------------------|
-| [#107911](/kubernetes/kubernetes/issues/107911) | Add CRI support to containerd  | @ruiwen-zhao    | [#6517](containerd/containerd/pull/6517) | containerd PR ready. Awaiting PR 102884 k/k merge |
+| [#107911](/kubernetes/kubernetes/issues/107911) | Add CRI support to containerd  | @ruiwen-zhao    | [#6517](https://github.com/containerd/containerd/pull/6517) | containerd PR ready. Awaiting PR 102884 k/k merge |
 | [#109469](/kubernetes/kubernetes/issues/109469) | Add cgroup v2 support          | TBD             | TBD     | No owner, not started       |
 | [#109547](/kubernetes/kubernetes/issues/109547) | TODO items to address in code  | TBD             | TBD     | No owner, not started       |
 | [#109553](/kubernetes/kubernetes/issues/109553) | Add /resize subresource to update pod resources | TBD | TBD | No owner, not started      | 
-
+| [#109905](/kubernetes/kubernetes/issues/109905) | Add E2E test case to revert resize patch | TBD | TBD | No owner, not started      |
 
 ## GA Blocker Issues
 
