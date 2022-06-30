@@ -16,6 +16,7 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 | Issue #                                         | Description                    | Owner           | PR      | Status                      |
 |-------------------------------------------------|--------------------------------|-----------------|---------|-----------------------------|
 | [#9043](/kubernetes/kubernetes/issues/9043)     | In-place Pod Update feature    | @vinaykul       | [#102884](kubernetes/kubernetes/pull/102884) | PR approved by SIG-API (Tim Hockin). Awaiting SIG-sched (@Huang-Wei) & SIG-node (Derek) review and approvals |
+| [#9043](/kubernetes/kubernetes/issues/110890)   | KEP update, documentation items   | @vinaykul       | TBD | Not started |
 
 ## Beta Blocker Issues
 | Issue #                                         | Description                    | Owner           | PR      | Status                      |
