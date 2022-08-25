@@ -6,9 +6,9 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 
 | Stage | Milestone |
 |-------|-----------|
-| Alpha | v1.25     |
-| Beta  | v1.26     |
-| GA    | v1.28     |
+| Alpha | v1.26     |
+| Beta  | v1.27     |
+| GA    | v1.29     |
 ---------------------
 
 ## Alpha Blocker Issues
