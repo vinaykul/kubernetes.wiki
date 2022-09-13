@@ -28,8 +28,8 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 | [#109905](/kubernetes/kubernetes/issues/109905) | Add E2E test case to revert resize patch | TBD | TBD | No owner, not started      |
 | [#110490](/kubernetes/kubernetes/issues/110490) | Add E2E test for scheduler, fix review items | @wangchen615 | Done | PRs merged     |
 | [#109905](/kubernetes/kubernetes/issues/111592) | Handle image update when awaiting resize | TBD | TBD | No owner, not started      |
-| [#111877](kubernetes/kubernetes/issues/111877)  | Add resize E2E tests in test/e2e_node | TBD | TBD | No owner, not started      |
-| [#112264](kubernetes/kubernetes/issues/112264)  | Investigate long delay in pod resize apiStatus update | TBD | TBD | No owner, not started      |
+| [#111877](/kubernetes/kubernetes/issues/111877)  | Add resize E2E tests in test/e2e_node | TBD | TBD | No owner, not started      |
+| [#112264](/kubernetes/kubernetes/issues/112264)  | Investigate long delay in pod resize apiStatus update | TBD | TBD | No owner, not started      |
 
 ## GA Blocker Issues
 
