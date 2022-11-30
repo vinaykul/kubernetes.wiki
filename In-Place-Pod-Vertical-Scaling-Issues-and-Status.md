@@ -30,6 +30,7 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 | [#109905](/kubernetes/kubernetes/issues/111592) | Handle image update when awaiting resize | TBD | TBD | No owner, not started      |
 | [#111877](/kubernetes/kubernetes/issues/111877)  | Add resize E2E tests in test/e2e_node | TBD | TBD | No owner, not started      |
 | [#114123](/kubernetes/kubernetes/issues/114123)  | Handle cpu.request=1m for pod create/resize | TBD | TBD | No owner, not started      |
+| [#114202](/kubernetes/kubernetes/issues/114202)  | Add support for memory.request with cgroupv2 | TBD | TBD | No owner, not started      |
 | [#114159](/kubernetes/kubernetes/issues/114159)  | Verify extended resources are reported in podstatus | TBD | TBD | No owner, not started |
 | [#113857](/kubernetes/kubernetes/issues/113857)  | Use libcontainer to update pod cgroups | TBD | TBD | No owner, not started      |
 | [#112264](/kubernetes/kubernetes/issues/112264)  | Investigate long delay in pod resize apiStatus update | TBD | TBD | No owner, not started      |
