@@ -35,6 +35,7 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 | [#114159](/kubernetes/kubernetes/issues/114159)  | Verify extended resources are reported in podstatus | TBD | TBD | No owner, not started |
 | [#113857](/kubernetes/kubernetes/issues/113857)  | Use libcontainer to update pod cgroups | TBD | TBD | No owner, not started      |
 | [#114888](/kubernetes/kubernetes/issues/114888)  | E2E Test cases for in-place resize | TBD | TBD | No owner, not started      |
+| [#114888](/kubernetes/kubernetes/issues/116431)  | Run in-place resize e2e tests in parallel | TBD | TBD | No owner, not started      |
 | [#112264](/kubernetes/kubernetes/issues/112264)  | Investigate long delay in pod resize apiStatus update | TBD | TBD | No owner, not started      |
 
 ## GA Blocker Issues
