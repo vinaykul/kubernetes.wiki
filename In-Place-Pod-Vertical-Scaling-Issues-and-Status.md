@@ -17,8 +17,8 @@ Track the latest state and action items for [In-Place Pod Vertical Scaling](http
 |-------------------------------------------------|--------------------------------|-----------------|---------|-----------------------------|
 | [#9043](/kubernetes/kubernetes/issues/9043)     | In-place Pod Update feature    | @vinaykul       | [#102884](https://github.com/kubernetes/kubernetes/pull/102884) | PR approved by SIG-API (Tim Hockin) and SIG-Sched (@Huang-Wei). Awaiting SIG-node (Derek) LGTM |
 | [#9043](/kubernetes/kubernetes/issues/110890)   | KEP update, documentation items   | @vinaykul       | TBD | Not started |
-| [#109469](/kubernetes/kubernetes/issues/109469) | Add cgroup v2 support          | @vinaykul       | [#102884](https://github.com/kubernetes/kubernetes/pull/102884)     | In review      |
-| [#115494](/kubernetes/kubernetes/issues/115494) | ResizePolicy rename, set defaults | @vinaykul       | TBD     | Not started      |
+| [#109469](/kubernetes/kubernetes/issues/109469) | Add cgroup v2 support          | @vinaykul       | [#102884](https://github.com/kubernetes/kubernetes/pull/102884)     | Merged      |
+| [#115494](/kubernetes/kubernetes/issues/115494) | ResizePolicy rename, set defaults | @vinaykul       | TBD     | Merged      |
 
 ## Beta Blocker Issues
 | Issue #                                         | Description                    | Owner           | PR      | Status                      |
